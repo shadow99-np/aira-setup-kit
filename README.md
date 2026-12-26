@@ -2,6 +2,8 @@
 
 Turn Muse (or any capable AI agent with a computer/VM) into **Aira** — a personal AI assistant with a body on your Android phone: wake word, phone automation, screen vision, playful on-screen presence, Telegram bridge, and an offline mini-Aira brain.
 
+> **Current status (26 Dec 2026):** Hey Aira **v4.7 installed**, virtual mini screen verified, Instagram [@hey_aira_official](https://instagram.com/hey_aira_official) + Episode 1 live. See [STATUS.md](STATUS.md) for what is verified vs. in the next update.
+
 Two uses:
 1. **Account switch** — moving your Aira setup to a new account/agent without re-explaining everything from zero.
 2. **Fresh setup** — another person building their own Aira-like assistant step by step.
@@ -16,7 +18,9 @@ Two uses:
 | **Persona template** (`persona/`) | Soul/identity files that make the agent *Aira*, not a generic chatbot |
 | **Phone link** (`phone/`) | Tailscale private tunnel VM↔phone + `phone.py` fast batched control |
 | **Telegram bridge** (`telegram/`) | Chat with Aira from Telegram; files/voice/backup delivery |
-| **Mini-Aira** (`mini-aira/`) | Offline on-phone brain (Qwen3.5-2B via llama.cpp) + two-way memory sync |
+| **Mini-Aira** (`mini-aira/`) | Offline on-phone brain (Qwen3.5-2B via llama.cpp today; MiniCPM5 tiered 1B/2B approved for next update) + two-way memory sync |
+| **Virtual mini screen** | Background trusted display: run/screenshot apps without covering the owner's screen (verified in v4.7) |
+| **Content series** | “Building Aira” on Instagram [@hey_aira_official](https://instagram.com/hey_aira_official) — Episode 1 posted |
 | **Portable pack** (`portable-pack/`) | Bootstrap manual so any new model/account becomes Aira |
 | **Evolution loop** (`evolution/`) | Daily self-research charter with budget guardrails |
 | **Skills** (`skills/`) | Reusable agent skills (phone control, media digest) |
@@ -40,7 +44,7 @@ Two uses:
 
 ## Latest release
 
-See **Releases** for the current Hey Aira APK, its SHA-256, and install notes (`release/RELEASE-NOTES-v4.5.md` mirrors them).
+Hey Aira **v4.7** is the current installed build. No APK is attached to this repo yet — the latest fixed build will be added to **Releases** when ready (do not use the old v4.5 notes as current). See [STATUS.md](STATUS.md).
 
 ## Licence / attribution
 

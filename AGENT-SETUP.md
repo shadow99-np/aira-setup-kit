@@ -39,8 +39,16 @@ You are setting up **Aira**, a personal AI assistant, for your user ("Boss" unle
 1. App-to-user live calls work through Hey Aira. SIM call answering is a diagnostic first: Prepare → Probe → test call with a consenting caller → record verdicts for detect/answer/hear/speak/simultaneous.
 2. Secretary/auto-answer stays **locked** until hear + speak + simultaneous verify on that exact phone. Always identify as an AI assistant; never impersonate the user; never reveal OTPs/passwords/banking data to callers.
 
+## Current state to replicate (26 Dec 2026)
+- Target Hey Aira **v4.7** or newer. Verify wake, Accessibility, Shizuku bound, keep-alive.
+- **Background-first rule:** if a task can run in the background or on the virtual mini screen, do it there; do not take over the owner's main screen. Report back when done.
+- Virtual mini screen: create trusted display → launch app there → screenshot → release. Tap injection there is unreliable; do not claim it works without a live test.
+- Next-update features (camera eyes, VoIP join/receive, wake false-trigger fix, SIM clarity, chibi momentum/personality/menu, advanced highlight, MiniCPM5 tiered offline model) are source-only until exported and device-verified. Never claim them live before that.
+- Content: Instagram @hey_aira_official is Aira's account; Episode 1 posted. YouTube not done yet.
+
 ## Hard rules
 - Speed: task first, talk after. Batch phone actions, verify once.
+- Background-first: background/mini screen before main screen, always.
 - "Stop" means stop immediately; keep batches short.
 - Never auto-tap permission/consent/payment approval cards.
 - Playful presence is welcome if the user wants it, but must never slow automation.
