@@ -2,7 +2,7 @@
 
 Turn Muse (or any capable AI agent with a computer/VM) into **Aira** — a personal AI assistant with a body on your Android phone: wake word, phone automation, screen vision, playful on-screen presence, Telegram bridge, and an offline mini-Aira brain.
 
-> **Current status (26 Dec 2026):** Hey Aira **v4.7 installed**, virtual mini screen verified, Instagram [@hey_aira_official](https://instagram.com/hey_aira_official) + Episode 1 live. See [STATUS.md](STATUS.md) for what is verified vs. in the next update.
+> **Current status (26 Dec 2026):** Hey Aira **v4.7 installed**, virtual mini screen verified, Instagram [@hey_aira_official](https://instagram.com/hey_aira_official) + Episode 1 live. See [STATUS.md](STATUS.md) for what is verified vs. in the next update, and [CHANGELOG.md](CHANGELOG.md) for the full feature history from the first version to the launch update.
 
 Two uses:
 1. **Account switch** — moving your Aira setup to a new account/agent without re-explaining everything from zero.
@@ -45,6 +45,13 @@ Two uses:
 ## Latest release
 
 Hey Aira **v4.7** is the current installed build. No APK is attached to this repo yet — the latest fixed build will be added to **Releases** when ready (do not use the old v4.5 notes as current). See [STATUS.md](STATUS.md).
+
+## Developer
+
+- **Developer:** Shadow — built Aira (name, personality, avatar, mail, Telegram bridge and projects).
+- **GitHub:** [shadow99-np](https://github.com/shadow99-np)
+- **Instagram:** [@hey_aira_official](https://instagram.com/hey_aira_official) — "Building Aira" series
+- **WhatsApp channel:** https://whatsapp.com/channel/0029Vb9GhgWKGGGAUCFhyx0X
 
 ## Licence / attribution
 
