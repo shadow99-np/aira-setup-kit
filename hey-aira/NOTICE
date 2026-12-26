@@ -1,0 +1,15 @@
+Hey Aira — attribution notes
+
+The SIM call-companion + shell call-audio diagnostic architecture
+(CallDiag.kt, ShellCallAudio in ShizukuEngine.kt) was inspired by
+the publicly documented design of Mika
+(https://github.com/wangzan101/Mika), Copyright 2026 wangzan101,
+licensed under the Apache License 2.0. No Mika code was copied;
+the implementation here is clean-room, written for Hey Aira's
+existing Shizuku UserService. Concept names such as "call
+companion", "Direct route" and "Redirect route" follow the
+public documentation's terminology.
+
+Shizuku-API 13.1.5 is MIT licensed (RikkaApps).
+Vosk / JNA / Kokoro / Qwen3.5 attributions live in NEXT-UPDATE.md
+and the model/tool docs.

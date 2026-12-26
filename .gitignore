@@ -1,0 +1,23 @@
+# Never commit secrets or private data
+.env
+*.env*
+*secret*
+*token*
+credentials*
+*.pem
+*.key
+*.keystore
+id_rsa*
+MEMORY.md
+USER.md
+memory/
+*.apk
+*.zip
+*.gguf
+models/
+toolchains/
+downloads/
+transcripts/
+__pycache__/
+*.muse-github-snapshot-sync.json
+*.muse-github-snapshot-sync.json.tmp-*

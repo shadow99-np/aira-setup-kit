@@ -1,1 +1,47 @@
-# aira-setup-kit
+# Aira Setup Kit 🐾
+
+Turn Muse (or any capable AI agent with a computer/VM) into **Aira** — a personal AI assistant with a body on your Android phone: wake word, phone automation, screen vision, playful on-screen presence, Telegram bridge, and an offline mini-Aira brain.
+
+Two uses:
+1. **Account switch** — moving your Aira setup to a new account/agent without re-explaining everything from zero.
+2. **Fresh setup** — another person building their own Aira-like assistant step by step.
+
+> **AI agents: start with [AGENT-SETUP.md](AGENT-SETUP.md).** It is written for you, in order, with verification steps. Humans: this README is your map.
+
+## What you get
+
+| Piece | What it does |
+|---|---|
+| **Hey Aira APK** (GitHub Release) | Android companion: "Hey Aira" wake word, Accessibility + Shizuku automation, screenshot/vision, captions/drawing/chibi presence, notification triage, Share-to-Aira, offline mini-Aira, call tools |
+| **Persona template** (`persona/`) | Soul/identity files that make the agent *Aira*, not a generic chatbot |
+| **Phone link** (`phone/`) | Tailscale private tunnel VM↔phone + `phone.py` fast batched control |
+| **Telegram bridge** (`telegram/`) | Chat with Aira from Telegram; files/voice/backup delivery |
+| **Mini-Aira** (`mini-aira/`) | Offline on-phone brain (Qwen3.5-2B via llama.cpp) + two-way memory sync |
+| **Portable pack** (`portable-pack/`) | Bootstrap manual so any new model/account becomes Aira |
+| **Evolution loop** (`evolution/`) | Daily self-research charter with budget guardrails |
+| **Skills** (`skills/`) | Reusable agent skills (phone control, media digest) |
+
+## Quick start (human)
+
+1. Install Muse / your agent and give it this repo link. Say: *"Follow AGENT-SETUP.md and set me up as Aira, one step at a time."*
+2. Download the **latest Hey Aira APK** from this repo's Releases and install it on your Android phone.
+3. In Hey Aira: enable Accessibility ("Aira automation"), overlay, notifications; set Muse as default assistant.
+4. Install Tailscale on the phone, sign in, approve the agent's VM device.
+5. Optional: create a Telegram bot with @BotFather and connect it through your agent's secure credential flow — **never paste the token in chat**.
+6. Optional: download the mini-Aira brain inside Hey Aira (~1.28 GB) for offline chat/call.
+
+## Safety rules (non-negotiable)
+
+- Never commit or paste secrets: bot tokens, signing keystores, `.env`, passwords. Use the platform's secure credential flow.
+- Private memory, chat logs and personal data do **not** belong in this repo. Keep them in your agent's private memory; move them only encrypted with your own key.
+- The agent must never auto-approve permission/consent/payment cards. Your finger taps those.
+- Hey Aira's command server must only be reachable over your private tailnet/LAN. Never port-forward it.
+- Call-answering/secretary features stay locked until two-way call audio is verified on your exact phone with a consenting test caller. The assistant must identify as an AI, never impersonate you.
+
+## Latest release
+
+See **Releases** for the current Hey Aira APK, its SHA-256, and install notes (`release/RELEASE-NOTES-v4.5.md` mirrors them).
+
+## Licence / attribution
+
+Hey Aira uses open-source components (Vosk, Shizuku-API, llama.cpp, Qwen models) under their own licences — see `hey-aira/NOTICE`. This kit is a personal project template; adapt the persona to your own assistant.
