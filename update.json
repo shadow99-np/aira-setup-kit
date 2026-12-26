@@ -1,0 +1,9 @@
+{
+  "versionName": "0.4.8",
+  "versionCode": 13,
+  "apkUrl": "https://github.com/shadow99-np/aira-setup-kit/releases/download/v0.4.8/hey-aira-0.4.8.apk",
+  "sha256": "af9b945a88a619496f2f2880a72dd8a4aa1cb8c650856cba29140e896d812963",
+  "sizeBytes": 68022255,
+  "changelog": "Hey Aira v4.8 launch update: camera eyes, clearer SIM calls, online-call join/receive, wake false-trigger fix, smoother chibi with props and clean menu, Orbit highlight explain, MiniCPM5 tiered offline mini-Aira, first-open welcome popup, locked official update source.",
+  "releaseUrl": "https://github.com/shadow99-np/aira-setup-kit/releases/tag/v0.4.8"
+}
