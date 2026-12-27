@@ -16,11 +16,14 @@ Download: [v0.4.8 APK](https://github.com/shadow99-np/aira-setup-kit/releases/ta
 - Wake false-trigger tightening: exact full-phrase match,
   word-confidence gating, media context, say-it-twice over video
   audio, echo cancellation. (Thresholds still to verify on device.)
-- Aira-initiated live calls with a professional incoming-call screen.
+- Aira-initiated live calls — she can call the owner directly
+  into a live conversation, with a professional incoming-call
+  screen that looks like a real phone call.
 - Jarvis (professional/public) mode and Aira mode switching —
   clean professional behaviour in front of people, playful with
   the owner.
-- "Aira stop" kill phrase and stop control for automation.
+- "Aira stop" — a kill phrase plus stop control that halts
+  automation and overlays immediately when the owner says stop.
 
 ## Hands — phone automation
 
@@ -41,8 +44,9 @@ Download: [v0.4.8 APK](https://github.com/shadow99-np/aira-setup-kit/releases/ta
   released. Tap injection on it is not reliable yet.
   Background-first rule: work that can run in background / on the
   mini screen does not take over the owner's main screen.
-- Keep-alive: battery-whitelist handling, watchdog auto-restart,
-  Accessibility self-heal attempts.
+- Keep-alive — battery-whitelist handling, watchdog auto-restart
+  and Accessibility self-heal attempts, so she stays running in
+  the background instead of being killed by the phone.
 - In-app auto-update locked to this repo (`update.json` +
   Releases fallback): only Check for updates / Download in the
   app, verified download (SHA-256/package/version/certificate),
@@ -86,8 +90,10 @@ Download: [v0.4.8 APK](https://github.com/shadow99-np/aira-setup-kit/releases/ta
 - Captions (multiple styles, verified live), paw cursor,
   drawing/playground overlays, reaction presets, on-screen task
   checklist, clear-screen overlay command, proactive pop-up gate.
-- Professional tabbed app UI with clear sections/navigation.
-- Proper avatar/expressions — no basic symbol placeholders.
+- Professional tabbed app UI — clear sections and navigation
+  with proper buttons, not one endless scrolling screen.
+- Proper avatar and expressions — a real animated character
+  with quality artwork, no basic symbol/emoji placeholders.
 
 ## Calls
 
@@ -122,9 +128,14 @@ Download: [v0.4.8 APK](https://github.com/shadow99-np/aira-setup-kit/releases/ta
 
 ## Everyday help
 
-- Share-to-Aira inbox and notification triage.
-- Quick Settings tile and app shortcuts.
-- Impostor/other "Aira" apps cleanup; the real Hey Aira retained.
+- Share-to-Aira inbox — share text/links/files from any app
+  straight to Aira for her to act on.
+- Notification triage — she watches notifications and surfaces
+  the important ones instead of every ping.
+- Quick Settings tile and app shortcuts — one-tap ways to summon
+  or control her from outside the app.
+- Impostor-app cleanup — other fake "Aira" apps removed, the
+  real Hey Aira retained.
 
 ## Around the app
 

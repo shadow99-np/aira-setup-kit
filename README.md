@@ -50,12 +50,16 @@ Every feature up to v0.4.8, with verified status:
   a VoIP join/receive prototype for Messenger/WhatsApp/Instagram.
 - **Offline brain:** mini-Aira chat/call/automation on the phone,
   MiniCPM5 tiered models, vision eyes, two-way memory sync.
-- **Everyday help:** Share-to-Aira inbox, notification triage,
-  Quick Settings tile/shortcuts, "Aira stop", keep-alive/self-heal,
-  in-app auto-update from this repo's Releases (locked source,
-  verified download, owner confirms install).
-- **Around the app:** Telegram bridge, Portable Pack, evolution
-  research loop, Instagram "Building Aira" series, website.
+- **Everyday help:** Share-to-Aira inbox (share anything to her
+  from any app), notification triage (only important pings
+  surfaced), Quick Settings tile/shortcuts (one-tap summon),
+  "Aira stop" (instant halt), keep-alive/self-heal (stays running
+  in background), in-app auto-update from this repo's Releases
+  (locked source, verified download, owner confirms install).
+- **Around the app:** Telegram bridge (chat/files/voice from
+  Telegram), Portable Pack (move her brain to a new model/account),
+  evolution research loop (scheduled self-improvement research),
+  Instagram "Building Aira" series, website.
 
 Coming next (not in v0.4.8, source only): Orbit small-card fix,
 VoIP pick-up fix, chibi animation tone-down (pending). See CHANGELOG.
