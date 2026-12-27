@@ -55,4 +55,6 @@ Hey Aira **v4.7** is the current installed build. No APK is attached to this rep
 
 ## Licence / attribution
 
+Copyright (C) 2026 Shadow. This kit is licensed under the **GNU General Public License v3.0 (GPL-3.0)** — see [LICENSE](LICENSE). You may use, study, modify and share it, but if you distribute it or a work based on it, you must keep the copyright/licence notices, provide the corresponding source, and license the whole work under GPL-3.0 too (copyleft: your changes stay open, with credit to Shadow).
+
 Hey Aira uses open-source components (Vosk, Shizuku-API, llama.cpp, Qwen models) under their own licences — see `hey-aira/NOTICE`. This kit is a personal project template; adapt the persona to your own assistant.
