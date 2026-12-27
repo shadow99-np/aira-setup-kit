@@ -1,9 +1,9 @@
 {
-  "versionName": "0.5.0",
-  "versionCode": 14,
-  "apkUrl": "https://github.com/shadow99-np/aira-setup-kit/releases/download/v0.5.0/hey-aira-0.5.0.apk",
-  "sha256": "b844d03b52551ef0fc6fa48636a8124e9e2f68fccfb0de22b1f842ae5721b0ce",
+  "versionName": "0.5.1",
+  "versionCode": 15,
+  "apkUrl": "https://github.com/shadow99-np/aira-setup-kit/releases/download/v0.5.1/hey-aira-0.5.1.apk",
+  "sha256": "a61cb823f5c0c482546ba6ef5ac6534cd1fb42d2f808925376f0a0bf21124c1c",
   "sizeBytes": 80672178,
-  "changelog": "Hey Aira v0.5.0 big update: living chibi 16 actions + tic-tac-toe, API setup (Gemini/OpenAI/Anthropic/OpenRouter/custom), GGUF model manager + Hugging Face download, per-mode chat/call brains, clean UI light/dark + 5-tab nav, Jarvis core Memory Vault/Autopilot/routines, Orbit highlight fix, VoIP pick-up fix, mini-Aira fixes, IME typing/clipboard, skill recorder, Bluetooth headset button controls. Device test pending.",
-  "releaseUrl": "https://github.com/shadow99-np/aira-setup-kit/releases/tag/v0.5.0"
+  "changelog": "Hey Aira v0.5.1 crash fix: v0.5.0 could die on open (wake foreground-service kill loop). Foreground-first services with dataSync fallback, wake mic eligibility gate, headset/camera/VoIP foreground fixes, startup isolation so one card can never crash the app, crash recording in /health. All v0.5.0 features included. Device test pending.",
+  "releaseUrl": "https://github.com/shadow99-np/aira-setup-kit/releases/tag/v0.5.1"
 }

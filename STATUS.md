@@ -1,14 +1,17 @@
 # Aira status — 27 December 2026
 
-Public-safe status snapshot. Hey Aira v0.5.0 big update exported
+Public-safe status snapshot. Hey Aira v0.5.1 crash fix exported
 27 December 2026 (device test pending); APK in this repo's
-[Releases](https://github.com/shadow99-np/aira-setup-kit/releases/tag/v0.5.0);
+[Releases](https://github.com/shadow99-np/aira-setup-kit/releases/tag/v0.5.1).
+Do not install v0.5.0 — it could crash instantly on open;
 website https://hey-aira.vercel.app/; licence GPL-3.0.
 Full feature list: [CHANGELOG.md](CHANGELOG.md).
 
 ## Latest export
 
-- **Hey Aira v0.5.0** (versionCode 14 / 0.5.0): living chibi
+- **Hey Aira v0.5.1** (versionCode 15 / 0.5.1): crash fix for
+  v0.5.0 (foreground-service kill loop + startup isolation),
+  plus all v0.5.0 features: living chibi
   (16 frame-by-frame actions) + tic-tac-toe, API setup
   (Gemini/OpenAI/Anthropic/OpenRouter/custom, keys encrypted
   on-phone), GGUF model manager + Hugging Face download,
