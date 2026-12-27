@@ -2,7 +2,7 @@
 
 Turn Muse (or any capable AI agent with a computer/VM) into **Aira** — a personal AI assistant with a body on your Android phone: wake word, phone automation, screen vision, playful on-screen presence, Telegram bridge, and an offline mini-Aira brain.
 
-> **Current status (26 Dec 2026):** Hey Aira **v4.7 installed**, virtual mini screen verified, Instagram [@hey_aira_official](https://instagram.com/hey_aira_official) + Episode 1 live. See [STATUS.md](STATUS.md) for what is verified vs. in the next update, and [CHANGELOG.md](CHANGELOG.md) for the full feature history from the first version to the launch update.
+> **Current status (27 Dec 2026):** Hey Aira **v0.4.8 launch update installed** (back-camera eyes verified live), website https://hey-aira.vercel.app/ live, Instagram [@hey_aira_official](https://instagram.com/hey_aira_official) + Episode 1 live, GPL-3.0. See [STATUS.md](STATUS.md) for what is verified vs. in the next update, and [CHANGELOG.md](CHANGELOG.md) for the full feature list up to v0.4.8 (next-update items listed separately there, not included).
 
 Two uses:
 1. **Account switch** — moving your Aira setup to a new account/agent without re-explaining everything from zero.
@@ -18,12 +18,47 @@ Two uses:
 | **Persona template** (`persona/`) | Soul/identity files that make the agent *Aira*, not a generic chatbot |
 | **Phone link** (`phone/`) | Tailscale private tunnel VM↔phone + `phone.py` fast batched control |
 | **Telegram bridge** (`telegram/`) | Chat with Aira from Telegram; files/voice/backup delivery |
-| **Mini-Aira** (`mini-aira/`) | Offline on-phone brain (Qwen3.5-2B via llama.cpp today; MiniCPM5 tiered 1B/2B approved for next update) + two-way memory sync |
+| **Mini-Aira** (`mini-aira/`) | Offline on-phone brain: MiniCPM5 tiered routing in v0.4.8 (1B real-time, 2B smart/tools, Qwen3.5-2B + eyes vision-only; models download on device) + two-way memory sync |
+| **Website** (`docs/`) | https://hey-aira.vercel.app/ — feature showcase, Download v0.4.8, Star on GitHub |
 | **Virtual mini screen** | Background trusted display: run/screenshot apps without covering the owner's screen (verified in v4.7) |
 | **Content series** | “Building Aira” on Instagram [@hey_aira_official](https://instagram.com/hey_aira_official) — Episode 1 posted |
 | **Portable pack** (`portable-pack/`) | Bootstrap manual so any new model/account becomes Aira |
 | **Evolution loop** (`evolution/`) | Daily self-research charter with budget guardrails |
 | **Skills** (`skills/`) | Reusable agent skills (phone control, media digest) |
+
+## What Aira can do
+
+Every feature up to v0.4.8, with verified status:
+[CHANGELOG.md](CHANGELOG.md). In short:
+
+- **Wake & voice:** on-device "Hey Aira" wake word opening the
+  default-assistant voice session, Aira-initiated live calls with a
+  professional call screen, Jarvis (professional) / Aira modes.
+- **Hands:** Accessibility + Shizuku-Next (shell UID, no root) phone
+  automation — tap/swipe/type/open apps, batched actions, screen
+  node reading with passwords masked, screenshot/screen vision,
+  private Tailscale command server, background virtual mini screen.
+- **Eyes:** screen vision plus front/back camera eyes on voice
+  command (back camera verified live in v0.4.8; frames memory-only,
+  indicator + auto-stop, never saved).
+- **Presence:** animated full-body chibi living on screen (momentum,
+  personality routes, rope/ladder props, petting, clean tap menu),
+  captions, paw cursor, drawing/playground overlays, reactions,
+  task checklist, Highlight & Explain with orange leader-line card.
+- **Calls:** SIM secretary (real multi-turn conversation verified;
+  identifies as an AI assistant, never impersonates the owner) and
+  a VoIP join/receive prototype for Messenger/WhatsApp/Instagram.
+- **Offline brain:** mini-Aira chat/call/automation on the phone,
+  MiniCPM5 tiered models, vision eyes, two-way memory sync.
+- **Everyday help:** Share-to-Aira inbox, notification triage,
+  Quick Settings tile/shortcuts, "Aira stop", keep-alive/self-heal,
+  in-app auto-update from this repo's Releases (locked source,
+  verified download, owner confirms install).
+- **Around the app:** Telegram bridge, Portable Pack, evolution
+  research loop, Instagram "Building Aira" series, website.
+
+Coming next (not in v0.4.8, source only): Orbit small-card fix,
+VoIP pick-up fix, chibi animation tone-down (pending). See CHANGELOG.
 
 ## Quick start (human)
 
@@ -44,7 +79,7 @@ Two uses:
 
 ## Latest release
 
-Hey Aira **v4.7** is the current installed build. No APK is attached to this repo yet — the latest fixed build will be added to **Releases** when ready (do not use the old v4.5 notes as current). See [STATUS.md](STATUS.md).
+Hey Aira **v0.4.8** (versionCode 13) is the current installed launch build: [Download the APK](https://github.com/shadow99-np/aira-setup-kit/releases/tag/v0.4.8). The in-app updater is locked to this repo's `update.json` / Releases. See [STATUS.md](STATUS.md).
 
 ## Developer
 
