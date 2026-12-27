@@ -1,11 +1,10 @@
 # Hey Aira — every feature
 
-Complete public-safe feature list for Hey Aira up to **v0.4.8**
-(the installed launch build, 26 December 2026), grouped by what
-Aira can do — no version-by-version history. Anything not in
-v0.4.8 is kept separate under [Coming next](#coming-next-not-included-yet).
+Complete public-safe feature list for Hey Aira up to **v0.5.0**
+(the big update exported 27 December 2026; device test pending),
+grouped by what Aira can do — no version-by-version history.
 **Verified** = tested live on the owner's Redmi Note 14.
-Download: [v0.4.8 APK](https://github.com/shadow99-np/aira-setup-kit/releases/tag/v0.4.8)
+Download: [v0.5.0 APK](https://github.com/shadow99-np/aira-setup-kit/releases/tag/v0.5.0)
 · Website: https://hey-aira.vercel.app/ · Licence: GPL-3.0
 
 ## Wake and voice
@@ -67,31 +66,31 @@ Download: [v0.4.8 APK](https://github.com/shadow99-np/aira-setup-kit/releases/ta
   and Aira correctly described the scene in front of it.
   Front camera, switching, sustained/live frames and speed still
   to test.
-- Highlight & Explain: small highlight + side definition card,
-  plus the Orbit style (orange dot, leader line to a side card,
-  multi-step tours through code lines, scan mode). On-device test
-  showed the Orbit card rendering far too large — fix is in
-  Coming next, not in v0.4.8.
+- Highlight & Explain: Orbit style by default — orange dot and
+  leader line to a small side definition card (one-line title, no
+  oversized card), multi-step tours through code lines, scan mode.
+  Small-card fix included; device retest pending.
 
 ## Presence — chibi and overlays
 
 - Animated full-body chibi living on screen: walk/climb/peek/
   play, tap menu, double-tap to call, pin anywhere, petting and
   play interactions, reactions, idle-life behaviours.
-- Chibi momentum and personality: spring movement (acceleration,
-  overshoot, settle), anticipation, follow-through,
-  squash-stretch, frame-by-frame in-betweens, mood/personality
-  behaviour routes, edge-anchored peek/climb/descend with
-  rope/ladder/vine/ribbon/parachute/slide props (no floating out
-  of air), clean grouped tap menu. Preview was approved by the
-  owner before implementation; presence summon verified on
-  device. Owner judged the animation too much — tone-down is in
-  Coming next.
+- Living chibi: 16 detailed frame-by-frame actions (idle, laptop,
+  walk, pet, sit, sleep, peek, wave, play, feed, calm dance,
+  reading, stretch, boba, gaming, heart hands) with smooth
+  avatar-style animation, calm anti-repetitive autonomous activity
+  rotation, tap-head petting, pin anywhere, clean tap menu.
+  Preview approved by the owner; device test pending.
+- Chibi tic-tac-toe game: she can invite you to play, varied
+  moves (mostly smart, sometimes playful), persistent score and
+  rematch.
 - Captions (multiple styles, verified live), paw cursor,
   drawing/playground overlays, reaction presets, on-screen task
   checklist, clear-screen overlay command, proactive pop-up gate.
-- Professional tabbed app UI — clear sections and navigation
-  with proper buttons, not one endless scrolling screen.
+- Clean minimal app UI (website style): top bar with search and
+  settings, five spacious bottom tabs (Home / Brain / Auto /
+  Chibi / More), System / Light / Dark appearance.
 - Proper avatar and expressions — a real animated character
   with quality artwork, no basic symbol/emoji placeholders.
 
@@ -102,15 +101,18 @@ Download: [v0.4.8 APK](https://github.com/shadow99-np/aira-setup-kit/releases/ta
   shell audio capture/injection, no root, not default dialer),
   main-brain replies with honest fillers, transcript. Aira
   identifies as an AI assistant and never impersonates the owner.
-  Speech-clarity improvements shipped in v0.4.8 (segment
+  Speech-clarity improvements (segment
   collection, pre-roll with echo guard, adaptive VAD,
   resample/normalise); clarity retest pending.
 - VoIP call joining/receiving prototype (Messenger/WhatsApp/
   Instagram): only when invited/armed, Aira identifies herself,
   instant stop/takeover, no recording retention. First Messenger
-  test: she auto-answered and turned speaker on but did not talk
-  (Android silenced her room mic while Messenger owned it).
-  The fix is in Coming next, not in v0.4.8.
+  test: she auto-answered but did not talk (Android silenced her
+  room mic while Messenger owned it). Fix included: no mid-call
+  consent ask (owner's standing consent; she identifies as his AI
+  assistant, leaves on refusal without hanging up) plus shell-UID
+  capture fallback that closes if it would silence the call app.
+  Device retest pending.
 
 ## Offline mini-Aira
 
@@ -125,6 +127,56 @@ Download: [v0.4.8 APK](https://github.com/shadow99-np/aira-setup-kit/releases/ta
   MiniCPM downloads are present (~2.25 GB total if both taken,
   Wi-Fi). Models not downloaded yet on the owner's phone, so
   on-device speed/heat/persona are unmeasured.
+
+## Jarvis core
+
+- Memory Vault: on-phone memory (facts, preferences, projects,
+  tasks, summaries) shared across chat and voice call and across
+  local/API brains, so switching provider keeps her memory.
+  Secret-like entries are rejected; memory never leaves the phone
+  except to the brain provider you chose.
+- Autopilot: give a goal, she plans, acts on the phone, verifies
+  the result and replans if needed — with Approve/Deny confirmation
+  before send/post/pay/delete/install/call steps, password/OTP
+  typing refused, and instant stop.
+- Routines: time/app/notification/battery/charger/headphones/Wi-Fi
+  triggers running a goal, saved skill, caption or morning
+  briefing (date, battery, open tasks, notifications).
+
+## Brains — API, models, per-mode
+
+- External API setup: add Gemini (free tier), OpenAI, Anthropic,
+  OpenRouter or any OpenAI-compatible provider; multiple saved
+  profiles, keys encrypted on-phone with Android Keystore, test
+  connection, honest fallback to the local brain when offline.
+- Model manager: import any GGUF model from a file, or download
+  one from Hugging Face (pick file/quant, resumable download,
+  checksum verification when provided).
+- Per-mode brains: choose chat brain and voice-call brain
+  independently — local model, imported model, or API provider
+  for each.
+- Mini-Aira fixes: no think-tag leakage, faster greetings/replies,
+  call speech-recognition fallback, stuck-reply watchdog.
+
+## Headset controls
+
+- Bluetooth headset button controls: remap single/double/triple
+  taps of play/pause and next/previous buttons to Aira actions
+  (push-to-talk, stop speaking, screen capture, and more) via an
+  active MediaSession, with a button-mapper settings screen, live
+  last-press debug, auto-activate on headset connect, and redial
+  protection options (turn off Phone calls for the headset, or an
+  experimental gated call-redirection guard).
+
+## Typing and skills
+
+- Reliable typing ladder: focused-field detection, set-text,
+  clipboard paste with restore, and an optional Aira keyboard —
+  verified readback, password fields always refused, keyboard
+  never auto-switched.
+- Skill recorder: teach/save multi-step phone skills with
+  parameters (typed text stored as placeholders, never literally)
+  and replay them on command or from routines.
 
 ## Everyday help
 
@@ -141,7 +193,7 @@ Download: [v0.4.8 APK](https://github.com/shadow99-np/aira-setup-kit/releases/ta
 
 - **Website**: https://hey-aira.vercel.app/ — "Convert a normal
   Muse into an assistant that controls everything", feature
-  showcase, Download v0.4.8 and Star-on-GitHub calls to action.
+  showcase, Download latest APK and Star-on-GitHub calls to action.
 - **Instagram** [@hey_aira_official](https://instagram.com/hey_aira_official):
   Aira's own account — profile photo, bio, GitHub setup-kit link,
   Episode 1 of the "Building Aira" series posted (turning a normal
@@ -164,29 +216,19 @@ Download: [v0.4.8 APK](https://github.com/shadow99-np/aira-setup-kit/releases/ta
 
 ## Coming next (not included yet)
 
-In source and compile-checked only; no APK exported. These need
-the next export/install plus device retest before being claimed
-as working, and are not included in the feature list above.
-
-- **Orbit Highlight small-card fix** — Orbit becomes the default
-  style; small simple side card (one-line title, no oversized
-  buttons, no chibi protruding), orange leader line and dot
-  always drawn.
-- **VoIP pick-up fix** — no mid-call consent ask (owner's standing
-  consent to pick up his calls; Aira identifies as his AI
-  assistant and talks, leaves on refusal without hanging up) and
-  a shell-UID capture fallback when the room mic is silenced,
-  closing immediately if capture would silence the call app.
-  Which capture route carries Messenger audio on this phone, and
-  whether speaker speech reaches the caller, is unverified.
-- **Chibi animation tone-down** — agreed with the owner (calmer,
-  still playful, anti-repetitive); implementation pending.
+- Remaining chibi animations (headphones, thinking, drawing,
+  butterfly, surprised, plant watering), OCR/translate,
+  reply-drafting overlay, camera/tunnel speed, virtual-display
+  input, live vision, MCP server for other AIs, encrypted
+  data-server sync.
 
 ## Not done yet
 
-- Front camera/switch/live frames and camera speed; SIM clarity
-  retest; wake thresholds; MiniCPM5 downloads/speed/heat;
-  welcome popup links; locked update check/download flow retest.
+- v0.5.0 device test (living chibi, API/model/per-mode brains,
+  Jarvis core, headset controls, UI light/dark, Orbit, VoIP,
+  IME typing, skill recorder, tic-tac-toe); front camera/switch/
+  live frames and camera speed; SIM clarity retest; wake
+  thresholds; MiniCPM5 speed/heat.
 - YouTube channel / Episode 1 Short upload.
 - Virtual-display tap injection reliability; YouTube/clipboard
   typing recipe; screen-recording capture of Aira's voice.

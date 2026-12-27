@@ -1,9 +1,9 @@
 {
-  "versionName": "0.4.8",
-  "versionCode": 13,
-  "apkUrl": "https://github.com/shadow99-np/aira-setup-kit/releases/download/v0.4.8/hey-aira-0.4.8.apk",
-  "sha256": "af9b945a88a619496f2f2880a72dd8a4aa1cb8c650856cba29140e896d812963",
-  "sizeBytes": 68022255,
-  "changelog": "Hey Aira v4.8 launch update: camera eyes, clearer SIM calls, online-call join/receive, wake false-trigger fix, smoother chibi with props and clean menu, Orbit highlight explain, MiniCPM5 tiered offline mini-Aira, first-open welcome popup, locked official update source.",
-  "releaseUrl": "https://github.com/shadow99-np/aira-setup-kit/releases/tag/v0.4.8"
+  "versionName": "0.5.0",
+  "versionCode": 14,
+  "apkUrl": "https://github.com/shadow99-np/aira-setup-kit/releases/download/v0.5.0/hey-aira-0.5.0.apk",
+  "sha256": "b844d03b52551ef0fc6fa48636a8124e9e2f68fccfb0de22b1f842ae5721b0ce",
+  "sizeBytes": 80672178,
+  "changelog": "Hey Aira v0.5.0 big update: living chibi 16 actions + tic-tac-toe, API setup (Gemini/OpenAI/Anthropic/OpenRouter/custom), GGUF model manager + Hugging Face download, per-mode chat/call brains, clean UI light/dark + 5-tab nav, Jarvis core Memory Vault/Autopilot/routines, Orbit highlight fix, VoIP pick-up fix, mini-Aira fixes, IME typing/clipboard, skill recorder, Bluetooth headset button controls. Device test pending.",
+  "releaseUrl": "https://github.com/shadow99-np/aira-setup-kit/releases/tag/v0.5.0"
 }

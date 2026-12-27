@@ -2,7 +2,7 @@
 
 Turn Muse (or any capable AI agent with a computer/VM) into **Aira** — a personal AI assistant with a body on your Android phone: wake word, phone automation, screen vision, playful on-screen presence, Telegram bridge, and an offline mini-Aira brain.
 
-> **Current status (27 Dec 2026):** Hey Aira **v0.4.8 launch update installed** (back-camera eyes verified live), website https://hey-aira.vercel.app/ live, Instagram [@hey_aira_official](https://instagram.com/hey_aira_official) + Episode 1 live, GPL-3.0. See [STATUS.md](STATUS.md) for what is verified vs. in the next update, and [CHANGELOG.md](CHANGELOG.md) for the full feature list up to v0.4.8 (next-update items listed separately there, not included).
+> **Current status (27 Dec 2026):** Hey Aira **v0.5.0 big update exported** (device test pending; v0.4.8 installed, back-camera eyes verified live), website https://hey-aira.vercel.app/ live, Instagram [@hey_aira_official](https://instagram.com/hey_aira_official) + Episode 1 live, GPL-3.0. See [STATUS.md](STATUS.md) for what is verified vs. in the next update, and [CHANGELOG.md](CHANGELOG.md) for the full feature list up to v0.5.0.
 
 Two uses:
 1. **Account switch** — moving your Aira setup to a new account/agent without re-explaining everything from zero.
@@ -18,8 +18,8 @@ Two uses:
 | **Persona template** (`persona/`) | Soul/identity files that make the agent *Aira*, not a generic chatbot |
 | **Phone link** (`phone/`) | Tailscale private tunnel VM↔phone + `phone.py` fast batched control |
 | **Telegram bridge** (`telegram/`) | Chat with Aira from Telegram; files/voice/backup delivery |
-| **Mini-Aira** (`mini-aira/`) | Offline on-phone brain: MiniCPM5 tiered routing in v0.4.8 (1B real-time, 2B smart/tools, Qwen3.5-2B + eyes vision-only; models download on device) + two-way memory sync |
-| **Website** (`docs/`) | https://hey-aira.vercel.app/ — feature showcase, Download v0.4.8, Star on GitHub |
+| **Mini-Aira** (`mini-aira/`) | Offline on-phone brain: MiniCPM5 tiered routing (1B real-time, 2B smart/tools, Qwen3.5-2B + eyes vision-only; models download on device) + two-way memory sync |
+| **Website** (`docs/`) | https://hey-aira.vercel.app/ — feature showcase, Download latest APK, Star on GitHub |
 | **Virtual mini screen** | Background trusted display: run/screenshot apps without covering the owner's screen (verified in v4.7) |
 | **Content series** | “Building Aira” on Instagram [@hey_aira_official](https://instagram.com/hey_aira_official) — Episode 1 posted |
 | **Portable pack** (`portable-pack/`) | Bootstrap manual so any new model/account becomes Aira |
@@ -28,7 +28,7 @@ Two uses:
 
 ## What Aira can do
 
-Every feature up to v0.4.8, with verified status:
+Every feature up to v0.5.0, with verified status:
 [CHANGELOG.md](CHANGELOG.md). In short:
 
 - **Wake & voice:** on-device "Hey Aira" wake word opening the
@@ -39,17 +39,28 @@ Every feature up to v0.4.8, with verified status:
   node reading with passwords masked, screenshot/screen vision,
   private Tailscale command server, background virtual mini screen.
 - **Eyes:** screen vision plus front/back camera eyes on voice
-  command (back camera verified live in v0.4.8; frames memory-only,
+  command (back camera verified live; frames memory-only,
   indicator + auto-stop, never saved).
-- **Presence:** animated full-body chibi living on screen (momentum,
-  personality routes, rope/ladder props, petting, clean tap menu),
-  captions, paw cursor, drawing/playground overlays, reactions,
-  task checklist, Highlight & Explain with orange leader-line card.
+- **Presence:** living chibi with 16 detailed frame-by-frame
+  actions (calm autonomous activities, petting, pin, tap menu,
+  tic-tac-toe game), captions, paw cursor, drawing/playground
+  overlays, reactions, task checklist, Orbit Highlight & Explain
+  with orange leader-line side card.
 - **Calls:** SIM secretary (real multi-turn conversation verified;
   identifies as an AI assistant, never impersonates the owner) and
   a VoIP join/receive prototype for Messenger/WhatsApp/Instagram.
-- **Offline brain:** mini-Aira chat/call/automation on the phone,
-  MiniCPM5 tiered models, vision eyes, two-way memory sync.
+- **Jarvis core:** Memory Vault shared across chat/call and
+  local/API brains, Autopilot (goal → plan → act → verify, with
+  approval before send/pay/delete), routines and morning briefing.
+- **Brains:** mini-Aira offline chat/call (MiniCPM5 tiered models,
+  vision eyes), external API setup (Gemini free tier, OpenAI,
+  Anthropic, OpenRouter, custom — keys encrypted on-phone), GGUF
+  model import / Hugging Face download, separate chat and
+  voice-call brain choices.
+- **Headset controls:** remap Bluetooth headset button taps
+  (single/double/triple) to Aira actions, with redial protection.
+- **Typing & skills:** reliable typing ladder with optional Aira
+  keyboard, and a skill recorder to teach/replay phone tasks.
 - **Everyday help:** Share-to-Aira inbox (share anything to her
   from any app), notification triage (only important pings
   surfaced), Quick Settings tile/shortcuts (one-tap summon),
@@ -61,8 +72,8 @@ Every feature up to v0.4.8, with verified status:
   evolution research loop (scheduled self-improvement research),
   Instagram "Building Aira" series, website.
 
-Coming next (not in v0.4.8, source only): Orbit small-card fix,
-VoIP pick-up fix, chibi animation tone-down (pending). See CHANGELOG.
+Clean minimal UI with System/Light/Dark appearance and five-tab
+navigation. v0.5.0 device test pending — see CHANGELOG/STATUS.
 
 ## Quick start (human)
 
@@ -83,7 +94,7 @@ VoIP pick-up fix, chibi animation tone-down (pending). See CHANGELOG.
 
 ## Latest release
 
-Hey Aira **v0.4.8** (versionCode 13) is the current installed launch build: [Download the APK](https://github.com/shadow99-np/aira-setup-kit/releases/tag/v0.4.8). The in-app updater is locked to this repo's `update.json` / Releases. See [STATUS.md](STATUS.md).
+Hey Aira **v0.5.0** (versionCode 14) is the latest big update: [Download the APK](https://github.com/shadow99-np/aira-setup-kit/releases/tag/v0.5.0). The in-app updater is locked to this repo's `update.json` / Releases. See [STATUS.md](STATUS.md).
 
 ## Developer
 
