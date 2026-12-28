@@ -1,9 +1,9 @@
 {
-  "versionName": "0.5.2",
-  "versionCode": 16,
-  "apkUrl": "https://github.com/shadow99-np/aira-setup-kit/releases/download/v0.5.2/hey-aira-0.5.2.apk",
-  "sha256": "9faf2322ca6ad08bb8400a597278a789861267ee87817892bafc09997adf6ae4",
-  "sizeBytes": 80885419,
-  "changelog": "Hey Aira v0.5.2 UI-open fix: v0.5.0/v0.5.1 main screen failed to inflate on fresh install (fallback screen only). Removed every unproven inflate mechanism from the new UI (hand-rolled vector path, ImageButton+tint+ripple top bar, theme-attr ProgressBar style, extended WebP avatar), core services now start before card wiring, per-card startup isolation. All v0.5.0 features included. Device test pending.",
-  "releaseUrl": "https://github.com/shadow99-np/aira-setup-kit/releases/tag/v0.5.2"
+  "versionName": "0.4.8",
+  "versionCode": 13,
+  "apkUrl": "https://github.com/shadow99-np/aira-setup-kit/releases/download/v0.4.8/hey-aira-0.4.8.apk",
+  "sha256": "af9b945a88a619496f2f2880a72dd8a4aa1cb8c650856cba29140e896d812963",
+  "sizeBytes": 68022255,
+  "changelog": "Hey Aira v0.4.8 Launch Update: camera eyes, SIM speech clarity, VoIP join/receive prototype, wake false-trigger fix, living chibi, Highlight & Explain, tiered offline mini-Aira, locked update source. Newer builds are in device testing and will replace this pointer only after they pass on the owner's phone.",
+  "releaseUrl": "https://github.com/shadow99-np/aira-setup-kit/releases/tag/v0.4.8"
 }

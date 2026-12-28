@@ -1,19 +1,16 @@
 # Aira status — 28 December 2026
 
-Public-safe status snapshot. Hey Aira v0.5.2 UI-open fix exported
-27 December 2026 (device test pending); APK in this repo's
-[Releases](https://github.com/shadow99-np/aira-setup-kit/releases/tag/v0.5.2).
-Do not install v0.5.0 — it could crash instantly on open;
-website https://hey-aira.vercel.app/; licence GPL-3.0.
+Public-safe status snapshot. Hey Aira **v0.4.8 Launch Update is
+the stable download** in this repo's
+[Releases](https://github.com/shadow99-np/aira-setup-kit/releases/tag/v0.4.8).
+Newer builds are in device testing on the owner's phone and are
+not published yet; they replace v0.4.8 only after passing that
+test. Website https://hey-aira.vercel.app/; licence GPL-3.0.
 Full feature list: [CHANGELOG.md](CHANGELOG.md).
 
-## Latest export
+## In device testing (not published)
 
-- **Hey Aira v0.5.2** (versionCode 16 / 0.5.2): UI-open fix —
-  v0.5.0/v0.5.1 main layout failed to inflate on fresh install;
-  every unproven inflate mechanism in the new UI was replaced
-  with proven equivalents and core services now start before
-  card wiring. All v0.5.0 features included: living chibi
+- Newer Hey Aira builds after v0.4.8, including: living chibi
   (16 frame-by-frame actions) + tic-tac-toe, API setup
   (Gemini/OpenAI/Anthropic/OpenRouter/custom, keys encrypted
   on-phone), GGUF model manager + Hugging Face download,
@@ -25,7 +22,7 @@ Full feature list: [CHANGELOG.md](CHANGELOG.md).
   headset button controls with redial protection.
 - Compile/build verified on the build machine; **on-device test
   pending** — features above are not yet claimed device-verified.
-- Previous installed build on the owner's phone: v0.4.8.
+- Stable public download until testing passes: v0.4.8.
 
 ## Installed / verified (v0.4.8)
 
@@ -51,8 +48,9 @@ it there and **do not take over the owner's main screen**.
 
 ## Not done yet
 
-- v0.5.0 install + device test script (chibi, brains, Jarvis core,
-  headset, UI themes, Orbit, VoIP, IME, skills, game).
+- Device test of the next build (chibi, brains, Jarvis core,
+  headset, UI themes, highlight, VoIP, IME, skills, game),
+  then publish it as the new stable release.
 - Front camera/switch/live frames, camera speed, SIM clarity,
   wake thresholds, MiniCPM5 speed/heat.
 - YouTube channel / Episode 1 Short upload.

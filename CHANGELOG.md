@@ -1,10 +1,11 @@
 # Hey Aira — every feature
 
-Complete public-safe feature list for Hey Aira up to **v0.5.2**
-(big update + crash fix, exported 27 December 2026; device test pending),
-grouped by what Aira can do — no version-by-version history.
+Complete public-safe feature list for Hey Aira, grouped by what
+Aira can do — no version-by-version history. Stable download is
+v0.4.8; newer features listed here are in device testing and not
+published yet.
 **Verified** = tested live on the owner's Redmi Note 14.
-Download: [v0.5.2 APK](https://github.com/shadow99-np/aira-setup-kit/releases/tag/v0.5.2) — install v0.5.2, not v0.5.0/v0.5.1 (their main screen failed to open)
+Download: [v0.4.8 APK](https://github.com/shadow99-np/aira-setup-kit/releases/tag/v0.4.8) — current stable Launch Update
 · Website: https://hey-aira.vercel.app/ · Licence: GPL-3.0
 
 ## Wake and voice
