@@ -1,9 +1,9 @@
 {
-  "versionName": "0.5.1",
-  "versionCode": 15,
-  "apkUrl": "https://github.com/shadow99-np/aira-setup-kit/releases/download/v0.5.1/hey-aira-0.5.1.apk",
-  "sha256": "a61cb823f5c0c482546ba6ef5ac6534cd1fb42d2f808925376f0a0bf21124c1c",
-  "sizeBytes": 80672178,
-  "changelog": "Hey Aira v0.5.1 crash fix: v0.5.0 could die on open (wake foreground-service kill loop). Foreground-first services with dataSync fallback, wake mic eligibility gate, headset/camera/VoIP foreground fixes, startup isolation so one card can never crash the app, crash recording in /health. All v0.5.0 features included. Device test pending.",
-  "releaseUrl": "https://github.com/shadow99-np/aira-setup-kit/releases/tag/v0.5.1"
+  "versionName": "0.5.2",
+  "versionCode": 16,
+  "apkUrl": "https://github.com/shadow99-np/aira-setup-kit/releases/download/v0.5.2/hey-aira-0.5.2.apk",
+  "sha256": "9faf2322ca6ad08bb8400a597278a789861267ee87817892bafc09997adf6ae4",
+  "sizeBytes": 80885419,
+  "changelog": "Hey Aira v0.5.2 UI-open fix: v0.5.0/v0.5.1 main screen failed to inflate on fresh install (fallback screen only). Removed every unproven inflate mechanism from the new UI (hand-rolled vector path, ImageButton+tint+ripple top bar, theme-attr ProgressBar style, extended WebP avatar), core services now start before card wiring, per-card startup isolation. All v0.5.0 features included. Device test pending.",
+  "releaseUrl": "https://github.com/shadow99-np/aira-setup-kit/releases/tag/v0.5.2"
 }

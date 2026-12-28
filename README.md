@@ -2,7 +2,7 @@
 
 Turn Muse (or any capable AI agent with a computer/VM) into **Aira** — a personal AI assistant with a body on your Android phone: wake word, phone automation, screen vision, playful on-screen presence, Telegram bridge, and an offline mini-Aira brain.
 
-> **Current status (27 Dec 2026):** Hey Aira **v0.5.1 crash fix exported** (device test pending; v0.5.0 could crash on open — install v0.5.1; back-camera eyes verified live on v0.4.8), website https://hey-aira.vercel.app/ live, Instagram [@hey_aira_official](https://instagram.com/hey_aira_official) + Episode 1 live, GPL-3.0. See [STATUS.md](STATUS.md) for what is verified vs. in the next update, and [CHANGELOG.md](CHANGELOG.md) for the full feature list up to v0.5.1.
+> **Current status (27 Dec 2026):** Hey Aira **v0.5.2 UI-open fix exported** (device test pending; v0.5.0 could crash on open — install v0.5.2; back-camera eyes verified live on v0.4.8), website https://hey-aira.vercel.app/ live, Instagram [@hey_aira_official](https://instagram.com/hey_aira_official) + Episode 1 live, GPL-3.0. See [STATUS.md](STATUS.md) for what is verified vs. in the next update, and [CHANGELOG.md](CHANGELOG.md) for the full feature list up to v0.5.2.
 
 Two uses:
 1. **Account switch** — moving your Aira setup to a new account/agent without re-explaining everything from zero.
@@ -28,7 +28,7 @@ Two uses:
 
 ## What Aira can do
 
-Every feature up to v0.5.1, with verified status:
+Every feature up to v0.5.2, with verified status:
 [CHANGELOG.md](CHANGELOG.md). In short:
 
 - **Wake & voice:** on-device "Hey Aira" wake word opening the
@@ -73,7 +73,7 @@ Every feature up to v0.5.1, with verified status:
   Instagram "Building Aira" series, website.
 
 Clean minimal UI with System/Light/Dark appearance and five-tab
-navigation. v0.5.1 device test pending — see CHANGELOG/STATUS.
+navigation. v0.5.2 device test pending — see CHANGELOG/STATUS.
 
 ## Quick start (human)
 
@@ -94,7 +94,7 @@ navigation. v0.5.1 device test pending — see CHANGELOG/STATUS.
 
 ## Latest release
 
-Hey Aira **v0.5.1** (versionCode 15) is the latest update (crash fix — do not install v0.5.0): [Download the APK](https://github.com/shadow99-np/aira-setup-kit/releases/tag/v0.5.1). The in-app updater is locked to this repo's `update.json` / Releases. See [STATUS.md](STATUS.md).
+Hey Aira **v0.5.2** (versionCode 16) is the latest update (UI-open fix — do not install v0.5.0/v0.5.1, their main screen failed to open): [Download the APK](https://github.com/shadow99-np/aira-setup-kit/releases/tag/v0.5.2). The in-app updater is locked to this repo's `update.json` / Releases. See [STATUS.md](STATUS.md).
 
 ## Developer
 
